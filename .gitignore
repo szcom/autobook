@@ -1,0 +1,11 @@
+.bookforge/
+runs/
+candidates/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+!.env.example
+.evn
+.evn.*

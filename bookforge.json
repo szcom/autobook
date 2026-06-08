@@ -1,0 +1,64 @@
+{
+  "project_name": "BookForge",
+  "series_name": "scratch-001",
+  "model": "gpt-5.2",
+  "max_output_tokens": 1800,
+  "context_paragraphs": 5,
+  "source_character_limit": 50000,
+  "candidate_word_target": "90-140",
+  "synthesizers": 2,
+  "criteria": [
+    {
+      "name": "clarity",
+      "weight": 0.25,
+      "description": "Easy to follow on a first read, with one main beat and enough breathing room for the reader."
+    },
+    {
+      "name": "continuity",
+      "weight": 0.2,
+      "description": "Fits the accepted manuscript and preserves character, setting, and causality."
+    },
+    {
+      "name": "emotional_connection",
+      "weight": 0.2,
+      "description": "Deepens attachment to existing characters and relationships through choice, gesture, or vulnerability."
+    },
+    {
+      "name": "specificity",
+      "weight": 0.15,
+      "description": "Uses concrete images, actions, and details instead of abstract summary."
+    },
+    {
+      "name": "tension",
+      "weight": 0.1,
+      "description": "Creates pressure, change, danger, desire, or an unanswered question."
+    },
+    {
+      "name": "freshness",
+      "weight": 0.1,
+      "description": "Adds surprise, contrast, or a new angle without becoming random."
+    }
+  ],
+  "voices": [
+    {
+      "name": "romance",
+      "prompt": "prompts/voices/romance.md"
+    },
+    {
+      "name": "adventure",
+      "prompt": "prompts/voices/adventure.md"
+    },
+    {
+      "name": "philosopher",
+      "prompt": "prompts/voices/philosopher.md"
+    },
+    {
+      "name": "connector",
+      "prompt": "prompts/voices/connector.md"
+    },
+    {
+      "name": "technophile",
+      "prompt": "prompts/voices/technophile.md"
+    }
+  ]
+}
